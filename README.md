@@ -1,50 +1,132 @@
-# Welcome to your Expo app 👋
+# ExpireX 📦
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A fully offline React Native mobile app for tracking supermarket product expiry dates.
 
-## Get started
+Built for **Musafir**, a supermarket worker in Saudi Arabia who needed a simple, reliable way to track hundreds of products with zero internet connectivity.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## 📱 Screenshots
 
-2. Start the app
+| Splash                              | Dashboard                                 | Product List                            | Add Product                   | Settings                                |
+| ----------------------------------- | ----------------------------------------- | --------------------------------------- | ----------------------------- | --------------------------------------- |
+| ![Splash](./screenshots/splash.png) | ![Dashboard](./screenshots/dashboard.png) | ![Products](./screenshots/products.png) | ![Add](./screenshots/add.png) | ![Settings](./screenshots/settings.png) |
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## ✨ Features
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- 🔒 Offline PIN authentication — no login required
+- 📦 Add products manually or via barcode scanner
+- ⏰ Expiry date tracking with color-coded status badges
+- 🔔 Local push notifications for expiring products
+- 🗄️ 100% offline SQLite database — works without internet
+- 🎨 Warm cream & brown UI design system
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## 🛠️ Tech Stack
 
-When you're ready, run:
+| Technology          | Purpose                  |
+| ------------------- | ------------------------ |
+| React Native + Expo | Mobile framework         |
+| expo-sqlite         | Offline local database   |
+| expo-notifications  | Local push notifications |
+| expo-camera         | Barcode scanner          |
+| AsyncStorage        | User preferences & PIN   |
+| TypeScript          | Type safety              |
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js v18+
+- Expo Go app on your phone
+- npm or yarn
+
+### Installation
 
 ```bash
-npm run reset-project
+# Clone the repository
+git clone https://github.com/sinanpinju2762/ExpireX.git
+
+# Navigate to project
+cd ExpireX
+
+# Install dependencies
+npm install
+
+# Start the development server
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Then scan the QR code with Expo Go on your phone.
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
+## 📁 Project Structure
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+ExpireX/
 
-## Join the community
+├── app/
 
-Join our community of developers creating universal apps.
+│ ├── index.tsx # Splash screen
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+│ ├── \_layout.tsx # Root layout
+
+│ ├── database/
+
+│ │ └── database.ts # SQLite setup
+
+│ └── screens/
+
+│ ├── OnboardingScreen.tsx
+
+│ ├── SetPinScreen.tsx
+
+│ ├── PinScreen.tsx
+
+│ ├── DashboardScreen.tsx
+
+│ ├── AddProductScreen.tsx
+
+│ ├── ProductListScreen.tsx
+
+│ └── SettingsScreen.tsx
+
+---
+
+## 🎨 Design System
+
+| Element        | Color                  |
+| -------------- | ---------------------- |
+| Background     | `#F5F0E8` Warm Cream   |
+| Header         | `#2C1810` Deep Brown   |
+| Primary        | `#8B4513` Saddle Brown |
+| Text Primary   | `#2C1810`              |
+| Text Secondary | `#8B7355`              |
+| Urgent Badge   | `#E53935` Red          |
+| Warning Badge  | `#F57C00` Orange       |
+| Safe Badge     | `#2E7D32` Green        |
+
+---
+
+## 👨‍💻 Developer
+
+**Mohammed Sinan A K**
+Full Stack Developer | React · Node.js · Express.js · MongoDB
+
+- 🔗 [LinkedIn](https://www.linkedin.com/in/sinanpinju)
+- 💻 [GitHub](https://github.com/sinanpinju2762)
+
+---
+
+## 📌 Status
+
+🚧 Active Development — UI complete, bug fixes in progress.
+
+---
+
+_Built with ❤️ for Musafir_
